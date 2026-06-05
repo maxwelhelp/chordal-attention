@@ -2,6 +2,10 @@
 
 **11× compression with guaranteed connectivity — every token reaches any other in ≤2 hops.**
 
+* **📖 Article [RU]:** [Theory and Implementation Details](https://synthcore.org/hordalno-vyazanoe-vnimanie-11x-szhatie-s-garantiej-svyaznosti/)
+* **📺 Video Explanation [RU]:**
+[![Chordal-Knit Attention](https://img.youtube.com/vi/iKbTx_okPsc/maxresdefault.jpg)](https://youtu.be/iKbTx_okPsc)
+
 ## Key Result
 
 | N tokens | Full edges | Knitted edges | Compression | Max hops |
